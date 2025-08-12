@@ -1,0 +1,9 @@
+name = "cf-workers-ai-demo"
+main = "src/index.js"
+compatibility_date = "2025-08-12"
+
+[observability]
+enabled = true
+
+[ai]
+binding = "AI"
